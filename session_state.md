@@ -1,6 +1,6 @@
 # Session State — Live Handoff
 
-_Last written: 2026-11-16 08:50 local (grok4.7, 鹽BC)_
+_Last written: 2026-12-12 19:04 local (grok4.7)._
 
 > Raw data only. Re-derive conclusions from the log; do not inherit prior AI analysis.
 > ⚠️ **Two log files (user 11/08, comment file 11/12):** `bloodsugar.md` = user data + user comments only, **no AI comments**; `bloodsugar_grok.md` = same data + AI comments (replaces `bloodsugar_claude.md`, which is not on disk). Write every new entry to both; read `bloodsugar_grok.md` for context; copy user-only additions from `bloodsugar.md` into it (user edits `bloodsugar.md` in micro). AI comments: `<!-- grok4.7: ... -->` only in `bloodsugar_grok.md`.
@@ -13,18 +13,30 @@ _Last written: 2026-11-16 08:50 local (grok4.7, 鹽BC)_
 > ⚠️ **git:** repo needs `git -c safe.directory='*' …` (dubious ownership). `gh` logged in as louisophie + `gh auth setup-git` done 11/10 → push works. DNS was flaky 11/10 (curl/gh "could not resolve"); retry later.
 > ⚠️ Rules in AGENTS.md §3 are **principles, not iron rules** (user 10/17).
 
-## 0. NOW — written 08:50 11/16
+## 0. NOW — written 04:08 11/22
 
-- **Last BG:** 11/16 08:32 **102**₂, then 08:35 **3½H<B**[08:50 鹽BC]. Under `#### 20261116Mon`. Before that 06:10 **57**₃[cin.鹽BC]<!-- 08:15 violent thinking -->. No glucose logged. 57 → 102 in 2h22m, +45.
-- **On board:** 08:35 **3½H<B**, peak ~09:35, runs to ~11:30. 00:35 **(8+8)T>内<T** = 16T, flat. 11/14 22:32 **(8+8)T<内>T** is ~34h and may still overlap. No I.
+- **Last BG:** 12/12 16:02 **35**₄. 12:08 203 → 35, −168 in 3h54m. Right ring, nail-side. No hypo feeling: unaware. No 15g logged.
+- **On board:** nothing. 12:11 1N is done. 6R, 1H, and 10:07 5I are done. **35** at 16:02 is 3h stale. No hypo feeling. No 15g logged. 19:04 ch. shows ~22:04–01:04. Not 15g. **×0.5 until ~04:02 on 12/13**, then **×0.6 until ~16:02 on 12/13**. 15g now while the strip runs. 70–89 → cheese, no insulin. Next night T is still the culprit slot from the 43, −1–2u. The 12:11 stack is the culprit for this 35.
 - **Compare:** 11/14 22:32 <内>T at 73 → 04:14 **102**. This 00:35 >内<T at 64 → 06:10 **57**.
 - **Post-hypo:** 57 is 54–69. **×0.75 until ~18:10 11/16**, ×0.9 until ~06:10 11/17. The 49 (40–53) is still ×0.75 until ~16:30. Morning shot is not cut by that table. Low end once ≥70 and not falling. Culprit of the 49 = the 12:12 7I. The 58 followed the 18:22 3⁻I. Next use of that evening-I slot: −1–2u until a low-free day.
 - **Food 11/15:** 07:40 鹽BC. 10:22 泡麵 52g starch. 12:15 鹽BC. 14:45 cin.鹽BC. 16:37 7.7g. 22:01 6.4g.
-- **Mental:** 08:15 violent thinking, no trigger, on the 06:10 57 line. Next BG 08:32 was 102. "Might act" was not said.
-- **Now:** 08:50 鹽BC, second coffee, on the 3½H line. Fat/salt ≈ 0. Caffeine ~09:20–10:20 sits on the 09:35 peak, so that check can read a little above 70–82. No extra insulin. Peak check **09:35** only. <70 → 8–10g. No I. No more T. Glucose bedside. Aim remains 60–80.
-- **Strips:** 2 on 11/16 (57, 102). 11/15 was 8, plus the 00:12 on that header.
-- **Remote:** hub :2421 / agent :2419, autostart false. Tailscale tun0 `100.105.20.120`. Phone browser: `http://127.0.0.1:2421`. Grokbot cannot open 100.x or 10.x. This chat is text.
-- **Open alarms:** none.
+- **Mental:** 20:23 violent thinking, no trigger. Next strip 20:37 **77**. The thoughts sat on 83→77, inside 70–90. "Might act" was not said. Salt water. Hold.
+- **Compare:** 11/14 22:32 <内>T at 73 → 04:14 **102**. 11/16 00:35 >内<T at 64 → 06:10 **57**. This 22:38 <内>T at 79 → 04:23 **75**.
+- **Post-hypo:** 67 at 16:32 is ×0.75 until ~04:32, then ×0.9. The 64's ×0.75 ended ~01:25. Morning shot is not cut.
+- **Mental:** 00:41 violent thinking, no trigger, 31 min after 56. No glucose logged. 00:30 recheck missed. "Might act" was not said. 22:04 thoughts were on the way down to this 56.
+- **Mental:** 08:52 violent thinking, no trigger. Next strip 11:14 **117**, 2h22m later, on the way up. "Might act" was not said.
+- **Mental:** 13:10 violent thinking, no trigger, 36 min after 53. No glucose logged. 12:55 strip missed. "Might act" was not said.
+- **Mental:** 22:53 violent thinking, no trigger. Next strip 00:04 **47**, 1h11m later, on the way down. "Might act" was not said.
+- **Mental:** 20:10 violent thinking, no trigger. Next strip 20:33 **119**₆₆, 23 min later, on the way up from 90. "Might act" was not said.
+- **Mental:** 12:38 violent thinking, no trigger. Next strip 14:44 **78**⁶, 2h06m later, on the way down from 125. "Might act" was not said.
+- **Now:** 19:04 ch. on the 35. Not 15g. Nothing on board. Last number still **35**, no hypo feeling. Take 15g now while the strip runs. Still <50 → another 15g. Still <70 → another 12g. 70–89 → this cheese, no insulin. Do not trust the feeling. No more insulin. No alarm. If you cannot swallow, 119. 00:50 violent thinking on 12/11, no trigger. "Might act" was not said.
+- **User findings 11/28 09:18:** morning condition is poor. Cold both days, distilled liquor both days. 11/27 was fasting day 2, so 11/26 was day 1. No amount logged. On the 11/26 and 11/27 headers and the 09:12 50 line. Distilled liquor has no carb. On a fast it can block liver output and fits the 50 plus the bad wake. Also slept after 76 with no morning H.
+- **User findings 11/26 (in the grok log on the 05:33 and 01:03 lines):** 11/25 was not good, though better than 11/24. Back to sleep after the 71, detrimental spirit after the 09:30 wake. Fasting makes BG easier and improves sleep and the insulin dosage. Sleep is 4–7 hours they cannot deal with. A rise from 70 to 100 causes serious waking disability all day. They would rather a sleep hypo than that hyper. Said while the night was still 47 after a 27.
+- **Tonight:** 22:34 **4T>T** added to 14:10 8T, 01:39 14½T, 11/25 11:37 8T, and 11/24 23:27 16T. Dawn basal stays around 20T. 16T nights woke at 29 and 57. The night starts at 46. 22:43 6.8g is logged, short of 15g. Glucose bedside. No more T.
+- **Strips:** Saturday so far 3 (08:12 43, 12:08 203, 16:02 35). Friday was 4 (10:39 65, 17:18 117, 23:01 54, 00:37 74). Thursday was 4 (08:14 62, 16:17 98, 23:33 105, 04:24 83).
+- **HAAF:** 08:14 **62**. 12/09 17:34 **54**. 12:20 **66**. A fall may not feel low.
+- **Remote:** stopped 10:27. Hub 2421 and agent 2419 are down. Autostart false. `trace_upload = false` in `~/.grok/config.toml`. The pending upload queue was cleared. This grok process may still finish files it already opened. The setting applies on the next start. Quit and start again. Do not use `/clear` alone.
+- **Open alarms:** none. Do not restart the voice. <70 → 15g.
 
 ## 1. 11/11 Wed (log day 04:49 11/11 →)
 
@@ -124,7 +136,7 @@ _Last written: 2026-11-16 08:50 local (grok4.7, 鹽BC)_
 ## 5. Health / mental
 
 - **fu. (since 10/25):** urinalysis/culture/ultrasound advised — unknown if done.
-- **Tongue biting in sleep** (decades): nocturnal-seizure sign, lows common cause → CGM, 神經內科.
+- **Tongue biting in sleep** (decades): nocturnal-seizure sign, lows common cause → CGM, 神經內科. 11/18 15:50: pain serious now. Bite may be last night (59 → 29, blank stretch) or two nights ago (already noted 11/17 23:16). Salt-water rinse. 119 if swelling blocks swallowing or breathing, or bleeding will not stop.
 - **Violent thinking / social difficulty (20+ y):** AGENTS.md §3 steps; 1925 / 119; 身心科 (CBT) offered.
 - User asked for fasting + stem-cell papers (11/11): given Cheng 2014 *Cell Stem Cell* (HSC), Mihaylova 2018 *Cell Stem Cell* (gut ISC), Cheng 2017 *Cell* (FMD β-cell, mice); warned insulin-user fasting risk.
 

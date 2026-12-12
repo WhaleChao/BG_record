@@ -57,6 +57,11 @@ _Last Updated: 2026-11-09_
 |mg/dL⁹|left forefinger|mg/dL₉|left forefinger on nail-side|
 |mg/dL⁰|left thumb|mg/dL₀|left thumb on nail-side|
 
+- `₃₃` (user 2026-11-24): right middle finger, a lower second site, further down from `₃`.
+- `₉₉` (user 2026-11-25): left index finger, a lower second site, further down from `₉`. Same doubled-subscript mark as `₃₃`.
+- `₇₇` (user 2026-12-02): left ring finger, nail-side, a lower second site, further down from `₇`. Same doubled-subscript mark as `₃₃` and `₉₉`.
+- `₆₆` (user 2026-12-03): left little finger, nail-side, a lower second site, further down from `₆`. Same doubled-subscript mark as `₃₃`, `₉₉`, and `₇₇`.
+
 - Insulin:
 
 |R|H|N|I‡|T|

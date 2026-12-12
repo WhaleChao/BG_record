@@ -70,7 +70,7 @@ edge-tts --voice zh-TW-HsiaoChenNeural --text "請量血糖" --write-media audio
 
 **Regenerate ALL standard warnings:** run `/data/data/com.termux/files/usr/tmp/opencode/gen_bg_warnings.sh`.
 
-**Pronunciation (2026-10-14):** the voice reads 量 as liàng4; for 量血糖 (liáng2) feed the homophone **涼** to edge-tts. `documents/gen_bg_warnings.sh` does this automatically (`gen <file> "<text>"`); add new lines there.
+**Pronunciation (2026-10-14, 著 2026-11-22):** the voice reads 量 as liàng4; for 量血糖 (liáng2) feed the homophone **涼** to edge-tts. 坐著涼 is then the word 著涼, which this voice reads **zháo** (catch a cold). `bg_warn5` puts U+200C between 著 and 涼 so 著 stays the neutral particle **zhe**. `documents/gen_bg_warnings.sh` does both (`gen <file> "<text>"`); add new lines there.
 
 **Best practice:** pre-generate warning MP3s ahead of time (as done), so alarm scripts only `termux-media-player play` the file — **no network, no live TTS, no termux-tts-speak** needed at alarm time.
 

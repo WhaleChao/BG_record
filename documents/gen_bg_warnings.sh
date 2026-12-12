@@ -5,7 +5,9 @@ cd "$(dirname "$0")/../audio" || exit 1
 V=zh-TW-HsiaoChenNeural
 gen() { edge-tts --voice $V --text "$(echo "$2" | sed 's/量/涼/g')" --write-media "$1.mp3"; }
 gen bg_warn1 "請量血糖。"
-gen bg_warn5 "量血糖，胰島素高峰到了，低血糖風險最高。低於九十馬上吃葡萄糖粉，開燈坐著量。"
+# U+200C between 著 and 量 (2026-11-22). 量→涼 would otherwise glue 著涼,
+# which this voice reads zháo ("catch a cold"). The separator keeps neutral zhe.
+gen bg_warn5 "量血糖，胰島素高峰到了，低血糖風險最高。低於九十馬上吃葡萄糖粉，開燈坐著‌量。"
 gen bg_0630  "六點半，量血糖，記錄晨起狀態。"
 gen bg_1820  "六點二十分，量血糖。八單位NPH正在上升，加上R的尾巴。低於七十，馬上吃葡萄糖粉六到九克。低於一百，先吃起司或奶粉。"
 gen bg_0300  "三點，量血糖。兩單位H加五單位NPH，NPH高峰快到了。低於九十，吃葡萄糖粉六克加起司。九十到一百一十，吃起司。高於一百一十，繼續睡。"
