@@ -1,6 +1,6 @@
 # Session State — Live Handoff
 
-_Last written: 2026-12-12 19:04 local (grok4.7)._
+_Last written: 2026-12-18 12:01 local (grok4.7). Friday open._
 
 > Raw data only. Re-derive conclusions from the log; do not inherit prior AI analysis.
 > ⚠️ **Two log files (user 11/08, comment file 11/12):** `bloodsugar.md` = user data + user comments only, **no AI comments**; `bloodsugar_grok.md` = same data + AI comments (replaces `bloodsugar_claude.md`, which is not on disk). Write every new entry to both; read `bloodsugar_grok.md` for context; copy user-only additions from `bloodsugar.md` into it (user edits `bloodsugar.md` in micro). AI comments: `<!-- grok4.7: ... -->` only in `bloodsugar_grok.md`.
@@ -15,8 +15,8 @@ _Last written: 2026-12-12 19:04 local (grok4.7)._
 
 ## 0. NOW — written 04:08 11/22
 
-- **Last BG:** 12/12 16:02 **35**₄. 12:08 203 → 35, −168 in 3h54m. Right ring, nail-side. No hypo feeling: unaware. No 15g logged.
-- **On board:** nothing. 12:11 1N is done. 6R, 1H, and 10:07 5I are done. **35** at 16:02 is 3h stale. No hypo feeling. No 15g logged. 19:04 ch. shows ~22:04–01:04. Not 15g. **×0.5 until ~04:02 on 12/13**, then **×0.6 until ~16:02 on 12/13**. 15g now while the strip runs. 70–89 → cheese, no insulin. Next night T is still the culprit slot from the 43, −1–2u. The 12:11 stack is the culprit for this 35.
+- **Last BG:** 11:46 **39**₃. Right middle, nail-side. 09:07 **77** → 39, −38 in 2h39m. User: can't get up at 7:00. [鹽BC] and [11:10 鹽BC] on the 4⁻R line. Not 15g. They did not feel the 35.
+- **On board:** 11:46 **39**. 09:19 **4⁻R<B** is 2h27m old, at its peak, still on until ~13:20–14:20. 09:19 **7T<T** is just starting. Power ~15:20, tail toward ~19:20. The 39 restarts **×0.5 until ~23:46**, then **×0.6 until ~11:46 on 12/19**. 7T now acts like ~14T. 15T on 73 woke at 34. 16T nights woke at 29 and 57. From 39 the T goes under 20. 15g now. It will not cover the R tail plus the T. Recheck ~12:05. Still <50 → another 15g. Still <70 → another 12g. Repeat through 15:20. No more insulin.
 - **Compare:** 11/14 22:32 <内>T at 73 → 04:14 **102**. This 00:35 >内<T at 64 → 06:10 **57**.
 - **Post-hypo:** 57 is 54–69. **×0.75 until ~18:10 11/16**, ×0.9 until ~06:10 11/17. The 49 (40–53) is still ×0.75 until ~16:30. Morning shot is not cut by that table. Low end once ≥70 and not falling. Culprit of the 49 = the 12:12 7I. The 58 followed the 18:22 3⁻I. Next use of that evening-I slot: −1–2u until a low-free day.
 - **Food 11/15:** 07:40 鹽BC. 10:22 泡麵 52g starch. 12:15 鹽BC. 14:45 cin.鹽BC. 16:37 7.7g. 22:01 6.4g.
@@ -29,12 +29,12 @@ _Last written: 2026-12-12 19:04 local (grok4.7)._
 - **Mental:** 22:53 violent thinking, no trigger. Next strip 00:04 **47**, 1h11m later, on the way down. "Might act" was not said.
 - **Mental:** 20:10 violent thinking, no trigger. Next strip 20:33 **119**₆₆, 23 min later, on the way up from 90. "Might act" was not said.
 - **Mental:** 12:38 violent thinking, no trigger. Next strip 14:44 **78**⁶, 2h06m later, on the way down from 125. "Might act" was not said.
-- **Now:** 19:04 ch. on the 35. Not 15g. Nothing on board. Last number still **35**, no hypo feeling. Take 15g now while the strip runs. Still <50 → another 15g. Still <70 → another 12g. 70–89 → this cheese, no insulin. Do not trust the feeling. No more insulin. No alarm. If you cannot swallow, 119. 00:50 violent thinking on 12/11, no trigger. "Might act" was not said.
+- **Now:** 12:01 **3.1g** on the 11:46 **39**. About +9–11. Not the 15g step. 4⁻R is 11 min past its peak, tail until ~13:20–14:20. 7T just into its start, power ~15:20, acts like ~14T. Take 15g now. Recheck ~12:20. Still <50 → another 15g. Still <70 → another 12g. 15g will not cover the tail plus the T. Sit. Stay awake. No hard movement. No alarm. No more insulin. They did not feel the 35. ×0.5 until ~23:46.
 - **User findings 11/28 09:18:** morning condition is poor. Cold both days, distilled liquor both days. 11/27 was fasting day 2, so 11/26 was day 1. No amount logged. On the 11/26 and 11/27 headers and the 09:12 50 line. Distilled liquor has no carb. On a fast it can block liver output and fits the 50 plus the bad wake. Also slept after 76 with no morning H.
 - **User findings 11/26 (in the grok log on the 05:33 and 01:03 lines):** 11/25 was not good, though better than 11/24. Back to sleep after the 71, detrimental spirit after the 09:30 wake. Fasting makes BG easier and improves sleep and the insulin dosage. Sleep is 4–7 hours they cannot deal with. A rise from 70 to 100 causes serious waking disability all day. They would rather a sleep hypo than that hyper. Said while the night was still 47 after a 27.
 - **Tonight:** 22:34 **4T>T** added to 14:10 8T, 01:39 14½T, 11/25 11:37 8T, and 11/24 23:27 16T. Dawn basal stays around 20T. 16T nights woke at 29 and 57. The night starts at 46. 22:43 6.8g is logged, short of 15g. Glucose bedside. No more T.
-- **Strips:** Saturday so far 3 (08:12 43, 12:08 203, 16:02 35). Friday was 4 (10:39 65, 17:18 117, 23:01 54, 00:37 74). Thursday was 4 (08:14 62, 16:17 98, 23:33 105, 04:24 83).
-- **HAAF:** 08:14 **62**. 12/09 17:34 **54**. 12:20 **66**. A fall may not feel low.
+- **Strips:** Friday so far 2 (09:07 77, 11:46 39). Thursday was 5 (08:45 34, 12:50 112, 17:01 37, 22:37 72, 00:20 102). Wednesday was 4 (06:11 64, 12:34 52, 17:48 45, 00:51 73).
+- **HAAF:** 12/12 16:02 **35**, no hypo feeling. 12/16 12:34 **52**, 17:48 **45**. 12/17 08:45 **34**, 17:01 **37**. 12/18 11:46 **39**. A fall may not feel low.
 - **Remote:** stopped 10:27. Hub 2421 and agent 2419 are down. Autostart false. `trace_upload = false` in `~/.grok/config.toml`. The pending upload queue was cleared. This grok process may still finish files it already opened. The setting applies on the next start. Quit and start again. Do not use `/clear` alone.
 - **Open alarms:** none. Do not restart the voice. <70 → 15g.
 
